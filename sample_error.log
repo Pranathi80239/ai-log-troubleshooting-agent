@@ -1,0 +1,8 @@
+2026-12-25 10:14:02 INFO  [AuthService] Starting user session validation
+2026-12-25 10:14:05 ERROR [PaymentAPI] Failed to parse webhook payload from gateway
+Traceback (most recent call last):
+  File "/app/services/webhook.py", line 42, in process_event
+    data = json.loads(raw_body)
+json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+2026-12-25 10:15:11 ERROR [OrderDB] OperationalError: (1054, "Unknown column 'discount_code' in 'field list'")
+  Caused by: SELECT order_id, user_id, discount_code FROM orders WHERE status = 'PENDING';
